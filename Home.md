@@ -1,4 +1,4 @@
-![OCP-hi-performance-comuting-v1-17a3x](https://github.com/opencomputeproject/OCP-SVR-HPC-High_Performance_Computing/assets/111308254/88a9802a-bcb5-4443-840b-12c552afdaa4)
+<img src="https://github.com/opencomputeproject/OCP-SVR-HPC-High_Performance_Computing/assets/111308254/88a9802a-bcb5-4443-840b-12c552afdaa4" width="125" alt="High Performance Computing (HPC) Sub-Project logo" />
 
 # Welcome to the OCP High Performance Computing (HPC) Sub-Project!
 
@@ -33,7 +33,7 @@ This Project is open to the public and we welcome all those who would like to be
 
 ### Incubation Committee Representative
 
-* (mailto:siamak.tavallaei@ocproject.net) (Individual)
+* [Siamak Tavallaei](mailto:siamak.tavallaei@ocproject.net) (Individual)
 
 ### SubProject Lead
 
