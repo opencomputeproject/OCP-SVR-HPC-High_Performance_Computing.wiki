@@ -4,7 +4,17 @@
 
 Welcome to the OCP High Performance Computing (HPC) Sub-Project. 
 
-The following presentation provides the motivation behind the OCP HPC SubProject's efforts as well as a brief overview of the HPCM Module
+We have been working on redefining an Open Industry Standard Computing Architecture for today's computing needs and it's called the "High Performance Compute Module - Wall of Compute" HPCM-WoC. Our most recent efforts have culminated in choosing a POC for an ASIC Emulation Application using the HPCM-WoC architectural approach. 
+
+We have created a proposal for this POC in response to the DOE/ORNL's New Frontiers RFP, which you are welcome to review here : -
+
+[https://docs.google.com/document/d/1tkU4vR2VdvRcwdMWejIoHuI1YDaokkExpgaAeDVXteM/edit?usp=sharing A Platform for the Development & Deployment of Domain Specific Supercomputers]
+
+We also presented an overview of this POC at the OCP Global Summit - 2024 here : -
+[https://www.youtube.com/watch?v=7BoEj7HwPLA Building a Digital Twin, Asic Emulation Platform, Using the OCP HPCM Wall of Compute - Recording]
+[https://drive.google.com/file/d/1mG52aginYEJXDHH2g-4N-vudVtw9AYrO/view?usp=drive_link Slides]
+  
+For more details on the motivation behind the OCP HPC SubProject's efforts as well as a brief overview of the HPCM Module, see : -
 
 [https://www.youtube.com/watch?v=6pGLyjar1WI HPC- The Next Generation - A Sustainable - Energy Centric Architecture first - Innovation : OCP Global Summit - Oct 2023]
 
@@ -28,7 +38,7 @@ We are currently preparing a response to the DOE/ORNL New Frontiers RFP. Below a
 
 [https://drive.google.com/file/d/1zQz7teLEZoB28oZoIKnmuL395DQHx5hE/view?usp=drive_link DOE New Frontiers Technical Requirements RFP - Draft]
 
-[https://docs.google.com/document/d/16MPci6SLV8d_q2Yh8hXzUPdJALc73Prvh4xkmG1TeVU/edit  DOE/ORNL New Frontiers OCP HPC SubProject Response - Draft]
+[https://docs.google.com/document/d/1fsPapI4O4573B6eQM9tnNxYyQymrIZ3dt0RNsYV4flk/edit  DOE/ORNL New Frontiers OCP HPC SubProject Response - Draft]
 
 This Project is open to the public and we welcome all those who would like to be involved.
 
@@ -49,7 +59,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ==Get Involved==
 
-:- [https://ocp-all.groups.io/g/OCP-HPC Mailing List]
+:- [https://ocp-all.groups.io/g/OCP-HPC OCP-HPC Groups.io Mailing List]
 :- [https://www.opencompute.org/projects/high-performance-computing-incubation OCP website]
 :- [https://ocp-all.groups.io/g/OCP-HPC/calendar Main OCP Calendar]
 
@@ -67,6 +77,21 @@ Every Other Tuesday at 8am Pacific Time
 :- PowerAPI: [https://drive.google.com/open?id=0B6FifPG3SXaxWEx1RVFEM3dYVE4zc2p6dXA5cFRxN1J4bUtv POWER API Overview]
 
 ==Recordings from Past Calls==
+
+===2024===
+:- Nov 26th, 2024 - Main Meeting - [https://docs.google.com/document/d/1oUe1xkoaXc3Wt9NMsWYwUGQvtE2d-MJsPZmhYFupm7s/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=QYkspk1kOO8 Zoom Recording]
+:- Oct 29th, 2024 - Main Meeting - [https://docs.google.com/document/d/15kujDg74M12R-uI4FaZEFY7X3Px0l599T0Tvsxruwl0/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=j8DYlvRuz7A Zoom Recording]
+:- Oct 1st, 2024 - Main Meeting - [https://docs.google.com/document/d/1xCQLsxACt5QgL0woJ0fQIvRqQ2jRLZIYYQwt1EJKH0I/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=ULwYNaVpYmU Zoom Recording]
+:- Sept 17th, 2024 - Main Meeting - [https://docs.google.com/document/d/1rGsahxbXGwtpsiwGsnxsv7qBIQlHZ93Jm2bN4AoYZOg/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=edRyIwRSiWI Zoom Recording]
+:- Sept 3rd, 2024 - Main Meeting - [https://docs.google.com/document/d/1WGe7dCJd84Y87DlkmtVGygYT-HBuQgy52tWVqzayDns/edit?usp=sharing Minutes] [https://drive.google.com/file/d/1MxoZpFRdWTP9Fpun--f6CuosKQiOOYWT/view?usp=drive_link - OCP Global Summit 2024 - Building a Digital Twin ASIC Emulation Platform - Draft Slides] - [https://www.youtube.com/watch?v=Q26mRCnvvjU Zoom Recording]
+:- Aug 20th, 2024 - Main Meeting - [https://docs.google.com/document/d/15ci_FLfyK1oY8dn2cX0Umb8n5rWazDkY9qE-9S2TQ-Q/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=6KKxuKMVbvE Zoom Recording]
+:- July 23rd, 2024 - Main Meeting - [https://docs.google.com/document/d/1oWUAWj7oGbTf52YHzJAWiUu8WdOSp1a8Micc50ZMn3o/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=Laqt-wfnfmY Zoom Recording]
+:- July 16th, 2024 - HPCM Interconnect Workstream Meeting [https://docs.google.com/document/d/1C0wqmo_cml0PDb_37v-ieuwSXCkmg_yO9S5By0-drqU/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=ZpRW1FMuGXg Zoom Recording]
+:- June 25th,2024 - Main Meeting - [https://docs.google.com/document/d/1r3wtLBSisa9JzuyhB-_i_tISv8buIXlz11KptBEy_VA/edit?usp=sharing Minutes] [https://docs.google.com/presentation/d/1lXOLnfLoBpKEMcMiMg2z9_hcLGOVk4600OGeutmjskA/edit?usp=sharing FPGA Emulation Prototyping  Platform Ideas - Slides]
+:- June 20th 2024 - HPCM System Management Workstream [https://docs.google.com/document/d/1sbSfdimL0-a3VPDwq6aI4j0rsFPJBXQ1oLhmIJK6aJg/edit?usp=sharing Minutes]
+:- June 19th 2024 - HPCM Thermal Management Workstream [https://docs.google.com/document/d/1IjNS4UnV1Tn7bbB35wFMx5xIfBiIGaVR6h-70BxdnTU/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=94XGwabk6NQ Zoom Recording]
+:- June 18th 2024 - HPCM Interconnect Workstream [https://docs.google.com/document/d/1Jw83uxAxYObfuDHFHPJKIoscKXFxQN_6-6r8f7JYUmg/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=q_I8ZdUm4Lg Zoom Recording]
+:- June 11th 2024 - Main Meeting - [https://docs.google.com/document/d/18TCCssJ15aMnsjzheWfNjV2OpSTUgStG_JjUxaXhTA0/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=sfBRFEx9FAs Zoom Recording]
 :- May 28th 2024 - Main Meeting - [https://docs.google.com/document/d/1J-uvdLk51nNBiHp1HjdwbuSkd1ik8hP3vqr30rfaNYo/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=Vz0PUxuvZX8 Zoom Recording]
 :- May 23rd 2024 - HPCM System Management workstream - [https://docs.google.com/document/d/1kf9yrNbtpHoajjVYvDgqCS3T8qmwgXHbO5Me-psED8w/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=GPAJ85mfm2M Zoom Recording]
 :- May 21st 2024 - HPCM Interconnect workstream - [https://docs.google.com/document/d/1TC7OlbY3-7zfjZr7QxycIZfh12K_sOzL7H3VykPyXd4/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=nyai2zilTgo Zoom Recording]
@@ -96,6 +121,8 @@ Every Other Tuesday at 8am Pacific Time
 :- Jan 16th, 2024 - HPCM Interconnect workstream - [https://www.youtube.com/watch?v=D2R5eCfUCm0 Zoom Recording]
 :- Jan 9th, 2024 - Main Meeting - [https://docs.google.com/document/d/1JRJNptZkb7qEHTDlws5CJg4M_fYAGR7mUXq8eplg9YE/edit?usp=sharing Minutes] - [https://www.youtube.com/watch?v=RrFgVtK5bEA Zoom Recording] - [https://drive.google.com/file/d/1p1elgz18U6a_Vk3p0TORLcTXnIfUMVY5/view?usp=drive_link Local Recording]
 :- Jan 4th, 2024 - HPCM System Management workstream - [https://www.youtube.com/watch?v=MLf2b5Bvrvc Zoom Recording]
+
+===2023===
 :- Dec 12th, 2023 - Main Meeting - [https://www.youtube.com/watch?v=TOZmUx6ulsg Zoom Recording] - [https://drive.google.com/file/d/1KKl13EaULRq2d6EPGwYwPGeOsi5Dd3az/view?usp=drive_link Local Recording] - [https://docs.google.com/document/d/1noKL-gdMgskyrsJ0KyqypH_1rxOOgHfb_e2cQIkK6Cg/edit?usp=sharing Minutes]
 :- Dec 7th, 2023 - HPCM System Management workstream - [https://www.youtube.com/watch?v=7s-CdHOQASo Zoom Recording]
 :- Dec 4th, 2023 - Interconnect Workstream Meeting - [https://www.youtube.com/watch?v=7vVtGpxtdY8 Zoom Recording] - [https://drive.google.com/file/d/1td1HEn_B4gKqULp1XkEi0bAyU5T1lJ4T/view?usp=drive_link Local Recording] - [https://drive.google.com/file/d/1JoKVlOT1wwHMCIu6wyhwg_-IHojwfKi7/view?usp=drive_link Recording Transcript] -  [https://drive.google.com/file/d/1yXlYn2MR5ugXCmGAjG2XqWfloP5y6HCG/view?usp=drive_link Amphenol Connector Proposal Presentation Slides]
@@ -120,6 +147,8 @@ Every Other Tuesday at 8am Pacific Time
 :- Feb 21st, 2023 [https://www.youtube.com/watch?v=tKqzd7a9WgQ Recording] [https://docs.google.com/document/d/1AlHrSQj3bFzAPbSo8D_TERMx4ctDYYg-CLtbChNr3oA/edit?usp=sharing Minutes] [https://docs.google.com/document/d/1rsfMXx_ZPk489H28mmYmdVIpRx9EZQBgMjJ4wB3mx28/edit?usp=sharing OCP HPCM Specification]  
 :- Feb 7th, 2023 [https://www.youtube.com/watch?v=Yn1YIsfcEvs Recording] [https://docs.google.com/document/d/1ebCI4vIkcDRSD0KMFoRuSnygf_VPwfRSl66hmT0Gumg/edit?usp=sharing Minutes] 
 :- Jan 10th, 2023 [https://www.youtube.com/watch?v=fUMPy6I1N60 Recording] [https://docs.google.com/document/d/1cE4SOcCvQIWjfI72BjgyuzAEnPqCPtVQcxbR2EsUqQ8/edit?usp=sharing Minutes] [https://drive.google.com/file/d/1Ux64pIgMp9LzU82jzLqep0yKs6AJ7aPH/view?usp=share_link DOE Advanced Computing Ecosystem Vendor Information Meeting Slides] [https://drive.google.com/file/d/11lzaTgnl2-okRIFxuDmkTFc9JvPPrjQo/view?usp=share_link HPC - The Next Generation 1/4/2023 - OCP HPC Working Slide Deck]
+
+===2022===
 :- Dec 13th, 2022 [https://www.youtube.com/watch?v=WDcDDiK8tTU Recording] [https://docs.google.com/document/d/1QlLvn8ZrDq1-b2fCXp9WMJQ-6YmFVMxBK7dN-B6xhOo/edit?usp=sharing Minutes] [https://drive.google.com/file/d/1lrb4_29o3g_Zr5vLc54HT9FXgNgngiU7/view?usp=share_link XConn CXL Switch Presentation]
 :- Nov 29th, 2022 [https://www.youtube.com/watch?v=_j9d_vR8q8Y Recording] [https://docs.google.com/document/d/1ktVt99M0aR9Yql4buEuF5Nuo_-NnFdOEhv-klGhhwxY/edit?usp=sharing Minutes]
 :- Nov 1st, 2022 [https://www.youtube.com/watch?v=U78xbvVTs8c Recording] [https://docs.google.com/document/d/1snRwabhb4bYvLJvbhJV8gk2GKuEXOj2jw-XIOy0WPOE/edit?usp=sharing Minutes]
@@ -141,6 +170,8 @@ Every Other Tuesday at 8am Pacific Time
 :- February 8th, 2022 [https://www.youtube.com/watch?v=TZssL5SqHk4 Recording] [https://docs.google.com/document/d/1u_eXLbzMEx71jm1b6IzcIr6r8QzyLNhdHRw-FAK3UOI/edit?usp=sharing Minutes] 
 :- January 25th, 2022 [https://www.youtube.com/watch?v=TyzBWL-Hv9M Recording] [https://docs.google.com/document/d/1d1TqL-UNRjWuRcwGxnUXqqDto-syjQ1PUjBbCkTjG2I/edit?usp=sharing Minutes] 
 :- January 11th, 2022 [https://www.youtube.com/watch?v=k5hCDzWEv6c Recording] [https://docs.google.com/document/d/1tF0D4WPxMwr_9Rpik-WTzYkCyyoIo-HeaLo4gBGkgKc/edit?usp=sharing Minutes] [https://drive.google.com/file/d/17jn15uTfKJwcn90qM_HUr68RPEn9esfa/view?usp=sharing HPC The Next Generation Presentation]
+
+===2021===
 :- December 14th, 2021 [https://www.youtube.com/watch?v=WnUaLwJnVys Recording] [https://docs.google.com/document/d/1RQcOrI-UYqYfLZiFrAA182_q6XiGWZ6cgB65G7M7uIs/edit?usp=sharing Minutes] 
 :- November 30th, 2021 [https://www.youtube.com/watch?v=kuWeOTy-rLg&feature=youtu.be Recording] [https://docs.google.com/document/d/1l3tBuUoPzbvIv_njBdyaUFSVT56bH3yEyHireYLad4o/edit?usp=sharing Minutes] [https://drive.google.com/file/d/1BRWqDXQPe3DPD_AKW7gm6uVXx5WFaUog/view?usp=sharing OCP Summit - HPCM - combined Lightning Talks - Slides] [https://www.youtube.com/watch?v=doYYZzWvZ-Q Recording] [https://drive.google.com/file/d/1w7wBjv1uPopKr9mSVtgPuqvFCI8jUusq/view?usp=sharing SC21 BOF - Modular, Flexible and Composable HPC Module, HPCM, from the Open Compute Project - Slides]
 :- October 19th, 2021 [https://www.youtube.com/watch?v=JOYUg_28AFk Recording] [https://docs.google.com/document/d/1bPeAdvsJIH0eNtdv2VzQJHQdmwFWHjNZqn3tOzaonyo/edit?usp=sharing Minutes] [https://drive.google.com/file/d/1kMz0jTesjs55BaHkNFIdtv9awhZ_6oJG/view?usp=sharing OCP Global Summit Presentation]
@@ -164,11 +195,15 @@ Every Other Tuesday at 8am Pacific Time
 :- February 9th, 2021 [https://www.youtube.com/watch?v=5TnviG_NllM&feature=youtu.be Recording] [https://docs.google.com/document/d/17jRxLVUUGoUtdjeFEOLajHYtF9Fzh-Gie1gt8sc3_fc/edit# Minutes]
 :- January 26th, 2021 [https://www.youtube.com/watch?v=jdrWfoI7EHw Recording] [https://docs.google.com/document/d/1SzggHUwVEfHklabcR9ZzNNPYHzk-7I_P9AyTo4FYjt4/edit?ts=6010a9fc Minutes] [https://drive.google.com/file/d/1PUoiXrK62pNwqtp_y2lRt11_Bx9CZwZ3/view?usp=sharing HPC Subproject - Phase 1 - Metrics & Additional Discussion Notes]
 :- January 12th, 2021 [https://www.youtube.com/watch?v=RI_mjPpstD8 Recording] [https://docs.google.com/document/d/1Dzhl4X0ZTHOteBBZdxbsRTEtpEsWJjlK6VD-v7pyPlo/edit?ts=5ffdead2# Minutes] [https://drive.google.com/file/d/1UqqVaJmmSekZMeOJ2U9X9fPWCdiRoN6k/view?usp=sharing Presentation]
+
+===2020===
 :- December 15th, 2020 [https://www.youtube.com/watch?v=t_AB8pSY0kU Recording] [https://docs.google.com/document/d/1xYIyuk4YDKOY7KGKgl09cK3TJBjjXOO9B4mOgRy20ag/edit?ts=5fd8f427 Minutes] [https://drive.google.com/file/d/1IiupSXFlXb0j0j7_lkvtD6czvoVaO8fg/view?usp=sharing Presentation]
 :- December 1st, 2020 [https://www.youtube.com/watch?v=UqL_119ZeV4 Recording] [https://docs.google.com/document/d/1k2C1pBLlXnmANuoDT1UoC6U8_Uq3Xbyiz8zyg9zFH6Q/edit# Minutes] [https://drive.google.com/file/d/1C1BL0wZSEVR4xW4KrXwteI0Bp8mES2wh/view?usp=sharing OCP HPC Subproject - Collating Focus Areas]
 :- November 3rd, 2020 [https://www.youtube.com/watch?v=6YEFEm_KtAg Recording] [https://docs.google.com/document/d/1JZFA36NLySAebJ1BgO0R7iLdtmFKRTv6Qu9m7hxY78w/edit# Minutes]
 :- October 20th, 2020 [https://www.youtube.com/watch?v=rhbD3ZDwqe0 Recording] [https://docs.google.com/document/d/19tEFIhn_0Yvi0IduMlsq_XuvdBN1lgibcsbO593AKOU/edit?usp=sharing Minutes]
 :- October 6th, 2020 [https://www.youtube.com/watch?v=-b1dOialdqQ Recording ] [https://docs.google.com/document/d/13ns56ee-AM8t9H8y0dBYL6CBMY0f3HMiq3ajr_2D0qs/edit Minutes]
+
+===2019===
 :- [https://www.youtube.com/watch?v=BT4JRm2_lRU&feature=youtu.be Frontera - May 30th, 2019]
 :- [https://www.youtube.com/watch?v=WkfBS97U9Qo&feature=youtu.be May 15th, 2019]
 :- [https://www.youtube.com/watch?v=_jw3qQmbcq4&feature=youtu.be May 1st, 2019]
@@ -178,6 +213,8 @@ Every Other Tuesday at 8am Pacific Time
 :- [https://www.youtube.com/watch?v=c3bMkK78HTU&feature=youtu.be February 13th, 2019]
 :- [https://www.youtube.com/watch?v=JTOLvw6insw&feature=youtu.be January 23rd, 2019]
 :- [https://www.youtube.com/watch?v=KBYStdH3014&feature=youtu.be January 9th, 2019]
+
+===2018===
 :- [https://www.youtube.com/watch?v=RyIeUcyPKp4&feature=youtu.be December 5th, 2018]
 :- [https://www.youtube.com/watch?v=zNPiC0kx95g&feature=youtu.be October 31st, 2018]
 :- [https://www.youtube.com/watch?v=zT5I6aztm2c&feature=youtu.be October 17th, 2018]
